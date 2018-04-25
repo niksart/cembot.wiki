@@ -1,4 +1,4 @@
-# Architecture of the cembot
+# Architecture of _cembot_
 
 ## schema
 
