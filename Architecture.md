@@ -1,4 +1,4 @@
-# Architecture of the *new* tgbot-spese
+# Architecture of the cembot
 
 ## schema
 
