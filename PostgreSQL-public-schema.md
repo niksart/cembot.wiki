@@ -21,4 +21,12 @@ CREATE TABLE authorizations (
     authorizer       integer, --User Id
     authorized       integer --User Id
 );
+
+
+CREATE TABLE idmappings (
+    username         varchar(20),
+    id               integer,
+    PRIMARY KEY (username, id)
+)
+
 ```
