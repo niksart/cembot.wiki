@@ -1,7 +1,7 @@
 ```
 CREATE TABLE transactions (
     id            bigserial,
-    payer         varchar(20),
+    payer         integer,
     amount        integer,
     time          integer,
     group_id      bigint,
@@ -12,13 +12,13 @@ CREATE TABLE transactions (
 CREATE TABLE payees (
     id               bigserial,
     transaction_id   bigint references transactions(id), -- FK Transactions.Id
-    payee            varchar(20),--# User Id
+    payee            integer,--# User Id
     PRIMARY KEY (id)
 );
 
 CREATE TABLE authorizations (
     id               bigserial,
-    authorizer       varchar(20), --User Id
-    authorized       varchar(20)--User Id
+    authorizer       integer, --User Id
+    authorized       integer --User Id
 );
 ```
