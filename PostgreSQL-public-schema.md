@@ -30,3 +30,5 @@ CREATE TABLE idmappings (
 )
 
 ```
+
+The updated version is always schema.sql!
